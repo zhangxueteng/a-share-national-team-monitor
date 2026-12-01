@@ -422,5 +422,13 @@
     "direct_count": 0,
     "tech_count": 309,
     "signal": "新闻线索偏向进场（待验证）"
+  },
+  {
+    "date": "2026-12-01",
+    "updated_at": "2026-12-01T02:00:48.390979+00:00",
+    "count": 550,
+    "direct_count": 0,
+    "tech_count": 289,
+    "signal": "信号混合 / 等待验证"
   }
 ]
