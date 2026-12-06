@@ -6253,7 +6253,7 @@
   },
   {
     "date": "2026-12-06",
-    "updated_at": "2026-12-05T20:31:45.380869+00:00",
+    "updated_at": "2026-12-06T07:33:47.375793+00:00",
     "funds": [
       {
         "code": "588000",
@@ -6314,54 +6314,6 @@
         "share_change_5d_pct": -1.926,
         "share_change_20d_pct": 0.541,
         "quadrant": "价格下跌 / 近5日份额减少"
-      },
-      {
-        "code": "159819",
-        "name": "人工智能ETF 易方达",
-        "index": "人工智能",
-        "price_close": 1.387,
-        "price_change_5d_pct": 2.665,
-        "price_change_20d_pct": 2.135,
-        "annual_share_change_pct": -26.243738476738486,
-        "share_change_5d_pct": -1.525,
-        "share_change_20d_pct": -2.908,
-        "quadrant": "价格上涨 / 近5日份额减少"
-      },
-      {
-        "code": "159995",
-        "name": "芯片ETF 国泰",
-        "index": "芯片",
-        "price_close": 0.902,
-        "price_change_5d_pct": 7.895,
-        "price_change_20d_pct": 8.413,
-        "annual_share_change_pct": 53.92928921710374,
-        "share_change_5d_pct": -0.401,
-        "share_change_20d_pct": -0.241,
-        "quadrant": "价格上涨 / 近5日份额减少"
-      },
-      {
-        "code": "159801",
-        "name": "芯片ETF 广发",
-        "index": "芯片",
-        "price_close": 0.895,
-        "price_change_5d_pct": 7.702,
-        "price_change_20d_pct": 8.092,
-        "annual_share_change_pct": -18.72360435974634,
-        "share_change_5d_pct": -2.799,
-        "share_change_20d_pct": -3.16,
-        "quadrant": "价格上涨 / 近5日份额减少"
-      },
-      {
-        "code": "159852",
-        "name": "软件ETF 嘉实",
-        "index": "软件",
-        "price_close": 0.637,
-        "price_change_5d_pct": 5.814,
-        "price_change_20d_pct": 1.92,
-        "annual_share_change_pct": 103.37925524493743,
-        "share_change_5d_pct": -0.867,
-        "share_change_20d_pct": -7.588,
-        "quadrant": "价格上涨 / 近5日份额减少"
       }
     ]
   }
