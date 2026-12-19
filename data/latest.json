@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-19T17:03:02.992379+00:00",
+  "updated_at": "2026-12-19T21:16:44.863751+00:00",
   "source": "Google News RSS public search results",
   "update_interval_hours": 6,
   "items": [
+    {
+      "id": "cac689413a5c3d7b918b",
+      "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ucThITnd4M09kbURENllfUkN2TUxtR0lrRy1FRlR5UHF0OEQtbFpzTUU4SVVoOWVZS0JBS1plZDd4STl1SVpGVg?oc=5",
+      "summary": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股 &nbsp;&nbsp; 财联社",
+      "source": "财联社",
+      "published": "2026-12-19T17:34:02+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "进场线索"
+    },
     {
       "id": "cb4e956001e876e5f6b8",
       "title": "尾盘大资金发力！一只沪深300ETF半小时成交117亿，占全天近八成 - 新浪网",
@@ -15,6 +30,21 @@
       "category": "etf",
       "tech": false,
       "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
+      "id": "9f877fa8bb44fd6d0220",
+      "title": "688126，被基金买到“举牌线”！此前多家公司也披露 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WalM2UFZESGtoSTBPUW1PZHM0MkloUVNMZlkySEs1cGt3a2t5RU40VjJfYlpEVk4zb1Y3YUdRcTBVQkZpNERabDR5cmtadXRfVU1yVUVrQ0hUYmVU?oc=5",
+      "summary": "688126，被基金买到“举牌线”！此前多家公司也披露 &nbsp;&nbsp; 证券时报",
+      "source": "证券时报",
+      "published": "2026-12-19T12:38:00+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "news",
+      "tech": false,
+      "etf_related": false,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
     },
@@ -32,6 +62,21 @@
       "etf_related": false,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
+    },
+    {
+      "id": "879cb7b15220b99e29d6",
+      "title": "【数据看盘】多只半导体相关ETF上周份额大增，彩田路席位1.49亿元买入神州信息 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03a2JHTHRNTWNXNHlYOU91aS1fMWxkS1VZRTJsSW1yVndRcUpZTHU2TlU1bmFzWVZtaVcwejU4ZVNiWGZydTJYVEVnMkhYbjR4OFYtMS1majM3LTRydkVUdg?oc=5",
+      "summary": "【数据看盘】多只半导体相关ETF上周份额大增，彩田路席位1.49亿元买入神州信息 &nbsp;&nbsp; 东方财富",
+      "source": "东方财富",
+      "published": "2026-12-19T11:58:58+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "进场线索"
     },
     {
       "id": "dc24213d60f25684b341",
@@ -390,21 +435,6 @@
       "category": "news",
       "tech": false,
       "etf_related": false,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "ced07817b16fabaf959a",
-      "title": "华海清科被举牌！科创半导体ETF华夏一个月举牌5只半导体股 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93bl82ZkEzZ3BQWUtTR1ZOUnB5X00wMUwxLUJsVTVxVzF5RGE1WEJ1MnBDQ0Z3b05EWGhSWE8zLTc1LVUzMkVHUw?oc=5",
-      "summary": "华海清科被举牌！科创半导体ETF华夏一个月举牌5只半导体股 &nbsp;&nbsp; 财联社",
-      "source": "财联社",
-      "published": "2026-12-18T11:37:40+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
     },
@@ -977,6 +1007,21 @@
       "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
+    },
+    {
+      "id": "64848af41c114ad42847",
+      "title": "12月17日沪深300ETF华安（515390）份额增加1600.00万份，最新份额30.79亿份，最新规模36.56亿元 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTYwR3cwaG82U2JEOENNMUx2ZC1Zb194azlEMDZMN0U0LTZKY3l3LXIxZnZsTy1uZldaeTFCNWd6c0IybERiVUdDcVZ5UTRnTTRla3l1LXRoejI2bjV3Z1N3TlBHN2NEYmNtaDZ2Tmd0SWV5UElXaVhoQkVyZXRXSDNyOWFzcnFoNXpRX1hqMndEbXlMVEN0cE9pVQ?oc=5",
+      "summary": "12月17日沪深300ETF华安（515390）份额增加1600.00万份，最新份额30.79亿份，最新规模36.56亿元 &nbsp;&nbsp; 新浪财经",
+      "source": "新浪财经",
+      "published": "2026-12-18T01:00:50+00:00",
+      "query": "(沪深300ETF OR 上证50ETF OR 中证500ETF OR 中证1000ETF) (份额 OR 申购 OR 赎回 OR 资金)",
+      "query_group": "宽基ETF",
+      "category": "etf",
+      "tech": false,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "进场线索"
     },
     {
       "id": "bc0bdfeeaabd14343d53",
@@ -1999,21 +2044,6 @@
       "direction": "中性线索"
     },
     {
-      "id": "cac689413a5c3d7b918b",
-      "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ucThITnd4M09kbURENllfUkN2TUxtR0lrRy1FRlR5UHF0OEQtbFpzTUU4SVVoOWVZS0JBS1plZDd4STl1SVpGVg?oc=5",
-      "summary": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股 &nbsp;&nbsp; 财联社",
-      "source": "财联社",
-      "published": "2026-12-16T23:11:44+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "进场线索"
-    },
-    {
       "id": "a628d36ec933da7f2280",
       "title": "【ETF观察】12月15日股票指数ETF净流入54.38亿元 - 新浪网",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDNYcV9WUjVlZmZObUFkV0EwcjlfdHBMb0RlcENHLWxqcjlYc3h0ZlZBNHZJOElUOFNzNzc0bF90cTdtMDNYbVNWWHFhN3Z4VGZEdXlaTTU5MUlzXzVFUGoxZDNzeE53eVVhTE8wa1l1Z2JOTmRCQ0JwVGZ2aEJLS2x3?oc=5",
@@ -2339,6 +2369,21 @@
       "query_group": "科技板块",
       "category": "etf",
       "tech": false,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
+      "id": "2cd11e33055b5de7b7a1",
+      "title": "突发！200亿存储芯片概念股获科创板半导体ETF举牌|盘后公告集锦 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tdUkwOWxLMlNDd2dnd0pIS3BkZ203UGpCdF9DMXZuNXlGcGVZOUhKcHNUcnMtakJfdVlLeVZvbm1ZelQ4b0YzVA?oc=5",
+      "summary": "突发！200亿存储芯片概念股获科创板半导体ETF举牌|盘后公告集锦 &nbsp;&nbsp; 财联社",
+      "source": "财联社",
+      "published": "2026-12-16T12:45:00+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
       "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
@@ -3934,6 +3979,21 @@
       "direction": "中性线索"
     },
     {
+      "id": "30eae1c27cf530ec84ff",
+      "title": "统一低碳科技（新疆）股份有限公司关于控股股东及其一致行动人拟通过公开征集转让方式协议 - 巨潮资讯",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PWUFHWEdNNlVlV1B0ZTJZSEM2MUZBTEgwdWl1d1dsNE53U1lDV3RmQXVwcDJIaGdWanM5bEdRQl9JSzdKeDVjdElmMUtZdDB0MVJsVlJEdHRONzdtR3hEMmd6YkRmMmFlSHgyR09uWnFEUQ?oc=5",
+      "summary": "统一低碳科技（新疆）股份有限公司关于控股股东及其一致行动人拟通过公开征集转让方式协议 &nbsp;&nbsp; 巨潮资讯",
+      "source": "巨潮资讯",
+      "published": "2026-12-15T08:00:00+00:00",
+      "query": "site:cninfo.com.cn (\"中央汇金\" OR 机构持仓)",
+      "query_group": "巨潮资讯",
+      "category": "news",
+      "tech": false,
+      "etf_related": false,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
       "id": "e255852da158d9d4781d",
       "title": "年内第5家！A股上市公司688120，被这只ETF举牌 - www.mrjjxw.com",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2N3dUR2k2YlIxamlFWjQydVZlbjlJUUlyb0h0YVh6YVBwc1RNQWhMSzdMa2w2LThBS0F6WEpkTFFWcDB3ckIyRUlEaThfOVRpbjN4M1gxVUhzWkY0SEwtX2pEdVpYQQ?oc=5",
@@ -4579,6 +4639,21 @@
       "direction": "中性线索"
     },
     {
+      "id": "ced07817b16fabaf959a",
+      "title": "华海清科被举牌！科创半导体ETF华夏一个月举牌5只半导体股 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93bl82ZkEzZ3BQWUtTR1ZOUnB5X00wMUwxLUJsVTVxVzF5RGE1WEJ1MnBDQ0Z3b05EWGhSWE8zLTc1LVUzMkVHUw?oc=5",
+      "summary": "华海清科被举牌！科创半导体ETF华夏一个月举牌5只半导体股 &nbsp;&nbsp; 财联社",
+      "source": "财联社",
+      "published": "2026-12-14T12:58:08+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
       "id": "aa1bc31e50584b3ac674",
       "title": "华海清科被举牌！科创半导体ETF华夏一个月举牌5只半导体股 - 新浪财经",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHcTJEMmVxQ21zMWw1U1ZpdllhVWZlVkJQTmtta1V1UmNzWnVCeDcweFhneVdlX3NGMWJQNndwUlYtcXFocWlENk9fYUNKa0Yyd1E2V3JGZnpScVlvMHhoR3hqOFNEMkxVTnFJTWprYUJGWnRWZkdIcw?oc=5",
@@ -5119,6 +5194,21 @@
       "direction": "中性线索"
     },
     {
+      "id": "ba135ff0f9b3154df749",
+      "title": "12:48:06【半导体芯片产业链回调，国产算力与端侧AI动态密集，关注南方基金旗下相关ETF】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hQkpHR1g1M1duYVczeUd4WjlCbG5ndkVqNjJEZEZ4RDA0Smc5cmFodXdKSzBxb3U0TC05Ukk3cTVGbUphcjhPUQ?oc=5",
+      "summary": "12:48:06【半导体芯片产业链回调，国产算力与端侧AI动态密集，关注南方基金旗下相关ETF】 &nbsp;&nbsp; 财联社",
+      "source": "财联社",
+      "published": "2026-12-14T05:35:51+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
       "id": "99a08659bca13dc40226",
       "title": "超230亿元，抄底！中证1000ETF、创业板ETF、科创50ETF、中证500ETF、沪深300ETF等成为“吸金”主力 - Sohu",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zMTRkNDBTM1FWWWFvYVAxOTFWV3VSXzJBTWlsblBsTXVZLXJVRUYwaUJmakVTUFM1cWNrYjI2T0J1aWh0ZnZKaDB4aFNocTFJc1E?oc=5",
@@ -5162,21 +5252,6 @@
       "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "进场线索"
-    },
-    {
-      "id": "ba135ff0f9b3154df749",
-      "title": "12:48:06【半导体芯片产业链回调，国产算力与端侧AI动态密集，关注南方基金旗下相关ETF】 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hQkpHR1g1M1duYVczeUd4WjlCbG5ndkVqNjJEZEZ4RDA0Smc5cmFodXdKSzBxb3U0TC05Ukk3cTVGbUphcjhPUQ?oc=5",
-      "summary": "12:48:06【半导体芯片产业链回调，国产算力与端侧AI动态密集，关注南方基金旗下相关ETF】 &nbsp;&nbsp; 财联社",
-      "source": "财联社",
-      "published": "2026-12-14T04:48:06+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
     },
     {
       "id": "337a9428a9ec8a212f46",
@@ -6075,6 +6150,21 @@
       "category": "tech",
       "tech": true,
       "etf_related": false,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
+      "id": "7293fc2b0e07994d18af",
+      "title": "688720，被科创半导体ETF举牌 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiVXdGTnRkaDQxdXV6Yndnb1hnV2R6VXFHUnJpU09PN1JhazRRM1FFYm9IQTR2TUdLUFBSekE3ZzZfdkxHcFBEMXlBcUl6NHVpM0Z2VEpSbzl3MzRCX3lCWWFlR2FnQQ?oc=5",
+      "summary": "688720，被科创半导体ETF举牌 &nbsp;&nbsp; 东方财富",
+      "source": "东方财富",
+      "published": "2026-12-11T08:58:52+00:00",
+      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
+      "query_group": "科技板块",
+      "category": "tech",
+      "tech": true,
+      "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
     },
@@ -10999,10 +11089,10 @@
       "direction": "中性线索"
     },
     {
-      "id": "28ed614c5917288e9aac",
-      "title": "三端合力夯实市场稳定底盘_山西监管局 - 中国证券监督管理委员会",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSkxDaW9JekhyV29lMEFYM1FvY2JBNXdDX3hXNjZQZTFTUXBBSU16a2dtUnI0YkFVUmh5ejBQd0l5ZUFxeUt4UHZCSzljNGtxWUd3Q1lBMC1odmlWcXIwOXhlMTFLMF92M3N6ZHFB?oc=5",
-      "summary": "三端合力夯实市场稳定底盘_山西监管局 &nbsp;&nbsp; 中国证券监督管理委员会",
+      "id": "584a3969009c7dca8e03",
+      "title": "资本市场稳市有底气_山西监管局 - 中国证券监督管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yTXFPUi1lM2VkQkROajdjNHRZWUQ2QWIyblF5Vmx5X2JMdVBJTGVPV2dSc1VvT0JSRkdHOXNoZjdGc052WGpndWNSTGpjN3Fyd0dUaFNUcDlaUFJQdENSMmN0TVh6eDdDek5Ecm9B?oc=5",
+      "summary": "资本市场稳市有底气_山西监管局 &nbsp;&nbsp; 中国证券监督管理委员会",
       "source": "中国证券监督管理委员会",
       "published": "2026-12-07T03:02:33+00:00",
       "query": "site:csrc.gov.cn (\"中央汇金\" OR \"证金公司\" OR ETF)",
@@ -11014,10 +11104,10 @@
       "direction": "中性线索"
     },
     {
-      "id": "584a3969009c7dca8e03",
-      "title": "资本市场稳市有底气_山西监管局 - 中国证券监督管理委员会",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yTXFPUi1lM2VkQkROajdjNHRZWUQ2QWIyblF5Vmx5X2JMdVBJTGVPV2dSc1VvT0JSRkdHOXNoZjdGc052WGpndWNSTGpjN3Fyd0dUaFNUcDlaUFJQdENSMmN0TVh6eDdDek5Ecm9B?oc=5",
-      "summary": "资本市场稳市有底气_山西监管局 &nbsp;&nbsp; 中国证券监督管理委员会",
+      "id": "28ed614c5917288e9aac",
+      "title": "三端合力夯实市场稳定底盘_山西监管局 - 中国证券监督管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSkxDaW9JekhyV29lMEFYM1FvY2JBNXdDX3hXNjZQZTFTUXBBSU16a2dtUnI0YkFVUmh5ejBQd0l5ZUFxeUt4UHZCSzljNGtxWUd3Q1lBMC1odmlWcXIwOXhlMTFLMF92M3N6ZHFB?oc=5",
+      "summary": "三端合力夯实市场稳定底盘_山西监管局 &nbsp;&nbsp; 中国证券监督管理委员会",
       "source": "中国证券监督管理委员会",
       "published": "2026-12-07T03:02:33+00:00",
       "query": "site:csrc.gov.cn (\"中央汇金\" OR \"证金公司\" OR ETF)",
@@ -16144,6 +16234,21 @@
       "direction": "中性线索"
     },
     {
+      "id": "763452705424d62aeaf8",
+      "title": "ETF规模速报 | 中证1000ETF南方，上周五净流入超122亿元 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FNEYzNnpJSzl6dzV2VGNPWTVOWmNXbWh1Q3JuNW1PdEc4Nk1MQVA0ZzVtZlJLNUJRaGpGUWZmYnYtZmd3akJQTVhYR1ZNQzNna2h6VzlseG5TXzBpbEtKU0ZkOXE3QQ?oc=5",
+      "summary": "ETF规模速报 | 中证1000ETF南方，上周五净流入超122亿元 &nbsp;&nbsp; 每日经济新闻",
+      "source": "每日经济新闻",
+      "published": "2026-11-30T08:00:00+00:00",
+      "query": "(沪深300ETF OR 上证50ETF OR 中证500ETF OR 中证1000ETF) (份额 OR 申购 OR 赎回 OR 资金)",
+      "query_group": "宽基ETF",
+      "category": "etf",
+      "tech": false,
+      "etf_related": true,
+      "direct_evidence_candidate": false,
+      "direction": "中性线索"
+    },
+    {
       "id": "04722fbb6c2e1daff02c",
       "title": "ETF资金流向观察|沪深300ETF、中证1000ETF、中证500ETF和创业板ETF近20日“吸金”居前 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UN0ZZZWlKX2RGX0dtcENOMGYxV3BMbWFPRHhjb3VpZTU3RlNicXBLU05LNm9WODJ3Nkg3Vlo2SFlzMUgtMWZZYUJPNjRpQnBDd2dveGRWbGVMdkN6OVZTakZZeTh4TXAwOGc?oc=5",
@@ -18070,21 +18175,6 @@
       "summary": "ETF规模速报 | 中证1000ETF南方，上周五净流入超122亿元 &nbsp;&nbsp; 21财经",
       "source": "21财经",
       "published": "2026-11-30T00:01:46+00:00",
-      "query": "(沪深300ETF OR 上证50ETF OR 中证500ETF OR 中证1000ETF) (份额 OR 申购 OR 赎回 OR 资金)",
-      "query_group": "宽基ETF",
-      "category": "etf",
-      "tech": false,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "763452705424d62aeaf8",
-      "title": "ETF规模速报 | 中证1000ETF南方，上周五净流入超122亿元 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FNEYzNnpJSzl6dzV2VGNPWTVOWmNXbWh1Q3JuNW1PdEc4Nk1MQVA0ZzVtZlJLNUJRaGpGUWZmYnYtZmd3akJQTVhYR1ZNQzNna2h6VzlseG5TXzBpbEtKU0ZkOXE3QQ?oc=5",
-      "summary": "ETF规模速报 | 中证1000ETF南方，上周五净流入超122亿元 &nbsp;&nbsp; 每日经济新闻",
-      "source": "每日经济新闻",
-      "published": "2026-11-29T23:47:00+00:00",
       "query": "(沪深300ETF OR 上证50ETF OR 中证500ETF OR 中证1000ETF) (份额 OR 申购 OR 赎回 OR 资金)",
       "query_group": "宽基ETF",
       "category": "etf",
@@ -22412,96 +22502,6 @@
       "etf_related": true,
       "direct_evidence_candidate": false,
       "direction": "中性线索"
-    },
-    {
-      "id": "569ee262a42c43d04f9b",
-      "title": "半导体板块冲高回落，半导体设备ETF易方达（159558）昨日逆势“吸金”2.7亿元 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YLWs3N1B4OTBKUXZ5OFI4cEZmMkM4UktBZ3lTNUcyTEdZMXg5dm1RYThnTXA2MFNaVmMwVG1mbWNLdlpQb2RrT0lpOXp6SnI0dHNMMEpqN1dJUWlRVTQ5dVVJTklWQQ?oc=5",
-      "summary": "半导体板块冲高回落，半导体设备ETF易方达（159558）昨日逆势“吸金”2.7亿元 &nbsp;&nbsp; 每日经济新闻",
-      "source": "每日经济新闻",
-      "published": "2026-11-26T05:09:00+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "3c752c7f38b37659f9f1",
-      "title": "半导体板块冲高回落，半导体设备ETF易方达（159558）昨日逆势“吸金”2.7亿元 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXBmWjNBS0cwZDhvS0YybFJNd3JhRzFIdlctMUFubG94VHkxeG51UnZoaklra2pZdmJaTC1fNTFMQnQtMGJiTlRKOWJ4QkNvOFhkR2paTVB3QjZYRDZ4aGpEaGc2UUdnWUZkbU1fZ2tkZi1ad1piR09VQV9DT3htVWFVWjJMM182?oc=5",
-      "summary": "半导体板块冲高回落，半导体设备ETF易方达（159558）昨日逆势“吸金”2.7亿元 &nbsp;&nbsp; Sohu",
-      "source": "Sohu",
-      "published": "2026-11-26T05:00:02+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "9adbcfb5083938395933",
-      "title": "11.25 ETF市场日报 | AI交易疑虑再度升温！半导体设备主题ETF全线重挫，美股生科QDII与港股消费逆市走强 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tcmdlYUVFYVBsdjlUdm1FcmJWZ0JuMk9tZmdRSGk4YWxpUk4tOE55Mm5neEFraWtrN3ZrbGJJbE5FckhDYV9NX1FUYnhKUTNBSVdwNDJwVEdJN1pvbFFRZg?oc=5",
-      "summary": "11.25 ETF市场日报 | AI交易疑虑再度升温！半导体设备主题ETF全线重挫，美股生科QDII与港股消费逆市走强 &nbsp;&nbsp; Jiemian.com",
-      "source": "Jiemian.com",
-      "published": "2026-11-26T03:56:07+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "d5877ad88854cddbe46b",
-      "title": "科创半导体ETF华夏（588170）跌1.43%，半日成交额44.87亿元 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU9mMUd4UjJfUDBFRHE4djJpTk9MNEtrNzlTZE1TVlhYb3dMSHhDZHVobjZPSUNoQ3FQQjhwZl9YZVNhTGs5VVdvNUoxTV9iTTc0am8ySXhSWkNzbENmcmRmV0tfSlJOQlBtYUE3czJILXdHWnJ1UktxNEdYdEtLekJBaFpoaDZJdV80Qjh6WkVYV1JnS3pKOA?oc=5",
-      "summary": "科创半导体ETF华夏（588170）跌1.43%，半日成交额44.87亿元 &nbsp;&nbsp; 新浪财经",
-      "source": "新浪财经",
-      "published": "2026-11-26T03:34:45+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "62330f5c62703d5f50e0",
-      "title": "半导体ETF南方（159325）跌1.50%，半日成交额7309.47万元 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVFjcExwZkdZVVYwakw5QWlQQWFib3p1a1lzQThoNk5IMU5qR2l3UWt5Y3M5LWlwS0JIODMxREoyQlRPOVdsNVYxNmUzTWNZd0c2SzE5SXVBekFPRHcwSE5vWmZnRTFCYjhJLTIycVM0NzZSXzNuVVlYVDNZNTFnZ3pmLWJ5ME9zVEFQbGxZcXNnVmNSeWlSSw?oc=5",
-      "summary": "半导体ETF南方（159325）跌1.50%，半日成交额7309.47万元 &nbsp;&nbsp; 新浪财经",
-      "source": "新浪财经",
-      "published": "2026-11-26T03:34:22+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
-    },
-    {
-      "id": "8ed95cf4f3f852a559fe",
-      "title": "半导体ETF鹏华（159813）跌1.41%，半日成交额1.12亿元 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0lkbk40TEQ4VURSM3VxemJMcTNPVmZYZnBMSF9obzcyeG1SaGVJaFdPQndkdG1DODV3YnZZQjdaMVQ4MXd6d2pQYXlsUzc1SUNiUkFVUW9LUEF2NVlRZFlxbkItakVJSzVpVnF1LWU4ZzhucEplaTlvZFVPLVpfYmFCS3d1NUEySk11b1VWaDVIM3g4VUNxZQ?oc=5",
-      "summary": "半导体ETF鹏华（159813）跌1.41%，半日成交额1.12亿元 &nbsp;&nbsp; 新浪财经",
-      "source": "新浪财经",
-      "published": "2026-11-26T03:31:59+00:00",
-      "query": "(半导体 OR 存储芯片 OR AI算力) (国家队 OR ETF OR 资金 OR 机构持仓)",
-      "query_group": "科技板块",
-      "category": "tech",
-      "tech": true,
-      "etf_related": true,
-      "direct_evidence_candidate": false,
-      "direction": "中性线索"
     }
   ],
   "history": [
@@ -23083,10 +23083,10 @@
     },
     {
       "date": "2026-12-20",
-      "updated_at": "2026-12-19T17:03:02.992379+00:00",
-      "count": 358,
+      "updated_at": "2026-12-19T21:16:44.863751+00:00",
+      "count": 362,
       "direct_count": 0,
-      "tech_count": 239,
+      "tech_count": 240,
       "signal": "新闻线索偏向进场（待验证）"
     }
   ],
