@@ -1,34 +1,9 @@
 {
-  "updated_at": "2026-12-23T06:11:03.156059+00:00",
+  "updated_at": "2026-12-23T13:49:35.786369+00:00",
   "source": "Shanghai and Shenzhen Stock Exchange public ETF share data via AKShare; cached verified values labeled stale when endpoints fail",
   "period_days": 365,
   "note": "一年份额变化以约一年前最近可用交易日为基准；近5/20日份额变化按交易所已公布的份额观测值计算（基准为第6/21个有效交易日）；接口失败时保留上次已验证值并标记旧数据，不用成交额或基金规模替代。",
-  "fetch_warnings": [
-    "SSE 20261223: KeyError",
-    "SSE 20261220: KeyError",
-    "SSE 20261219: KeyError",
-    "SSE 20261213: KeyError",
-    "SSE 20261212: KeyError",
-    "SSE 20261206: KeyError",
-    "SSE 20261205: KeyError",
-    "SSE 20261129: KeyError",
-    "SSE 20261128: KeyError",
-    "SZSE 20261203-20261209: ConnectionError",
-    "SZSE 20261210-20261216: ConnectionError",
-    "SZSE 20261217-20261223: ConnectionError",
-    "SZSE 20251203-20251209: ConnectionError",
-    "SZSE 20251210-20251216: ConnectionError",
-    "SZSE 20251217-20251223: ConnectionError",
-    "SZSE 20261024-20261030: ConnectionError",
-    "SZSE 20261031-20261106: ConnectionError",
-    "SZSE 20261107-20261113: ConnectionError",
-    "SZSE 20261114-20261120: ConnectionError",
-    "SZSE 20261121-20261127: ConnectionError",
-    "SZSE 20261128-20261204: ConnectionError",
-    "SZSE 20261205-20261211: ConnectionError",
-    "SZSE 20261212-20261218: ConnectionError",
-    "SZSE 20261219-20261223: ConnectionError"
-  ],
+  "fetch_warnings": [],
   "funds": [
     {
       "code": "588000",
@@ -50,8 +25,12 @@
       "status": "ok",
       "status_label": "已取得历史份额",
       "source_report": "SSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
+      "price_date": "2026-12-23",
+      "price_close": 1.317,
+      "price_change_5d_pct": -7.188,
+      "price_change_20d_pct": 5.024,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "588200",
@@ -73,8 +52,12 @@
       "status": "ok",
       "status_label": "已取得历史份额",
       "source_report": "SSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
+      "price_date": "2026-12-23",
+      "price_close": 0.834,
+      "price_change_5d_pct": -8.653,
+      "price_change_20d_pct": 6.378,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "588170",
@@ -96,8 +79,12 @@
       "status": "ok",
       "status_label": "已取得历史份额",
       "source_report": "SSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
+      "price_date": "2026-12-23",
+      "price_close": 0.73,
+      "price_change_5d_pct": -10.429,
+      "price_change_20d_pct": 15.689,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "588760",
@@ -119,8 +106,12 @@
       "status": "ok",
       "status_label": "已取得历史份额",
       "source_report": "SSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
+      "price_date": "2026-12-23",
+      "price_close": 0.593,
+      "price_change_5d_pct": -5.573,
+      "price_change_20d_pct": 5.142,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "588050",
@@ -162,12 +153,15 @@
       "shares_20d_date": "2026-11-24",
       "share_change_20d_pct": -1.644,
       "short_share_status": "ok",
-      "status": "stale",
-      "status_label": "接口暂时失败，沿用上次已验证数据",
+      "status": "ok",
+      "status_label": "已取得历史份额",
       "source_report": "SZSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，",
-      "cache_updated_at": "2026-12-22T23:07:32.042009+00:00"
+      "price_date": "2026-12-23",
+      "price_close": 1.296,
+      "price_change_5d_pct": -6.763,
+      "price_change_20d_pct": 5.452,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "159995",
@@ -186,12 +180,11 @@
       "shares_20d_date": "2026-11-24",
       "share_change_20d_pct": 2.077,
       "short_share_status": "ok",
-      "status": "stale",
-      "status_label": "接口暂时失败，沿用上次已验证数据",
+      "status": "ok",
+      "status_label": "已取得历史份额",
       "source_report": "SZSE official via AKShare",
       "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，",
-      "cache_updated_at": "2026-12-22T23:07:32.042009+00:00"
+      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
     },
     {
       "code": "159801",
@@ -210,12 +203,11 @@
       "shares_20d_date": "2026-11-24",
       "share_change_20d_pct": -0.798,
       "short_share_status": "ok",
-      "status": "stale",
-      "status_label": "接口暂时失败，沿用上次已验证数据",
+      "status": "ok",
+      "status_label": "已取得历史份额",
       "source_report": "SZSE official via AKShare",
       "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，",
-      "cache_updated_at": "2026-12-22T23:07:32.042009+00:00"
+      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
     },
     {
       "code": "159852",
@@ -234,12 +226,15 @@
       "shares_20d_date": "2026-11-24",
       "share_change_20d_pct": 1.705,
       "short_share_status": "ok",
-      "status": "stale",
-      "status_label": "接口暂时失败，沿用上次已验证数据",
+      "status": "ok",
+      "status_label": "已取得历史份额",
       "source_report": "SZSE official via AKShare",
-      "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，",
-      "cache_updated_at": "2026-12-22T23:07:32.042009+00:00"
+      "price_date": "2026-12-23",
+      "price_close": 0.611,
+      "price_change_5d_pct": -0.489,
+      "price_change_20d_pct": 10.289,
+      "price_status": "ok",
+      "price_source": "AKShare public ETF daily price history"
     },
     {
       "code": "159915",
@@ -258,12 +253,11 @@
       "shares_20d_date": "2026-11-24",
       "share_change_20d_pct": 18.635,
       "short_share_status": "ok",
-      "status": "stale",
-      "status_label": "接口暂时失败，沿用上次已验证数据",
+      "status": "ok",
+      "status_label": "已取得历史份额",
       "source_report": "SZSE official via AKShare",
       "price_status": "missing",
-      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，",
-      "cache_updated_at": "2026-12-22T23:07:32.042009+00:00"
+      "price_warning": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，"
     }
   ],
   "price_note": "ETF price returns are market-price performance, not investor identity or ETF share flow."

@@ -5989,7 +5989,9 @@
         "share_change_20d_pct": 9.168,
         "quadrant": "价格上涨 / 近5日份额减少",
         "forward_5d_pct": -1.771,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -10.286,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "588200",
@@ -6003,7 +6005,9 @@
         "share_change_20d_pct": 6.451,
         "quadrant": "价格上涨 / 近5日份额增加",
         "forward_5d_pct": -2.632,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -12.211,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "588170",
@@ -6017,7 +6021,9 @@
         "share_change_20d_pct": 61.65,
         "quadrant": "价格上涨 / 近5日份额增加",
         "forward_5d_pct": 0.38,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -7.478,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "588760",
@@ -6031,7 +6037,9 @@
         "share_change_20d_pct": -15.744,
         "quadrant": "价格上涨 / 近5日份额减少",
         "forward_5d_pct": -2.896,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -9.604,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "588050",
@@ -6059,7 +6067,9 @@
         "share_change_20d_pct": -1.72,
         "quadrant": "价格上涨 / 近5日份额减少",
         "forward_5d_pct": -3.345,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -9.686,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "159995",
@@ -6101,7 +6111,9 @@
         "share_change_20d_pct": -6.843,
         "quadrant": "价格上涨 / 近5日份额减少",
         "forward_5d_pct": 1.595,
-        "forward_5d_date": "2026-12-06"
+        "forward_5d_date": "2026-12-06",
+        "forward_20d_pct": -2.552,
+        "forward_20d_date": "2026-12-23"
       },
       {
         "code": "159915",
@@ -7245,7 +7257,9 @@
         "annual_share_change_pct": 96.39433563267974,
         "share_change_5d_pct": 2.435,
         "share_change_20d_pct": 3.512,
-        "quadrant": "价格下跌 / 近5日份额增加"
+        "quadrant": "价格下跌 / 近5日份额增加",
+        "forward_5d_pct": -6.992,
+        "forward_5d_date": "2026-12-23"
       },
       {
         "code": "588200",
@@ -7257,7 +7271,9 @@
         "annual_share_change_pct": 164.25429529554344,
         "share_change_5d_pct": 0.02,
         "share_change_20d_pct": 7.945,
-        "quadrant": "价格下跌 / 近5日份额增加"
+        "quadrant": "价格下跌 / 近5日份额增加",
+        "forward_5d_pct": -8.452,
+        "forward_5d_date": "2026-12-23"
       },
       {
         "code": "588170",
@@ -7269,7 +7285,9 @@
         "annual_share_change_pct": 3542.355586336482,
         "share_change_5d_pct": 7.327,
         "share_change_20d_pct": 34.543,
-        "quadrant": "价格下跌 / 近5日份额增加"
+        "quadrant": "价格下跌 / 近5日份额增加",
+        "forward_5d_pct": -8.978,
+        "forward_5d_date": "2026-12-23"
       },
       {
         "code": "588760",
@@ -7281,7 +7299,9 @@
         "annual_share_change_pct": -27.78856974084115,
         "share_change_5d_pct": -0.329,
         "share_change_20d_pct": -6.956,
-        "quadrant": "价格下跌 / 近5日份额减少"
+        "quadrant": "价格下跌 / 近5日份额减少",
+        "forward_5d_pct": -5.423,
+        "forward_5d_date": "2026-12-23"
       },
       {
         "code": "159915",
@@ -7606,6 +7626,84 @@
         "share_change_5d_pct": 0.371,
         "share_change_20d_pct": 16.813,
         "quadrant": "价格上涨 / 近5日份额增加"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "updated_at": "2026-12-23T13:49:44.585914+00:00",
+    "funds": [
+      {
+        "code": "588000",
+        "name": "科创50ETF 华夏",
+        "index": "科创50",
+        "price_close": 1.317,
+        "price_change_5d_pct": -7.188,
+        "price_change_20d_pct": 5.024,
+        "annual_share_change_pct": 102.03733691413734,
+        "share_change_5d_pct": 2.396,
+        "share_change_20d_pct": 3.842,
+        "quadrant": "价格下跌 / 近5日份额增加"
+      },
+      {
+        "code": "588200",
+        "name": "科创芯片ETF 嘉实",
+        "index": "科创芯片",
+        "price_close": 0.834,
+        "price_change_5d_pct": -8.653,
+        "price_change_20d_pct": 6.378,
+        "annual_share_change_pct": 172.92838236200086,
+        "share_change_5d_pct": 0.683,
+        "share_change_20d_pct": 4.977,
+        "quadrant": "价格下跌 / 近5日份额增加"
+      },
+      {
+        "code": "588170",
+        "name": "科创半导体ETF 华夏",
+        "index": "科创半导体",
+        "price_close": 0.73,
+        "price_change_5d_pct": -10.429,
+        "price_change_20d_pct": 15.689,
+        "annual_share_change_pct": 3858.944762737297,
+        "share_change_5d_pct": 7.774,
+        "share_change_20d_pct": 32.188,
+        "quadrant": "价格下跌 / 近5日份额增加"
+      },
+      {
+        "code": "588760",
+        "name": "科创人工智能ETF 广发",
+        "index": "科创人工智能",
+        "price_close": 0.593,
+        "price_change_5d_pct": -5.573,
+        "price_change_20d_pct": 5.142,
+        "annual_share_change_pct": -26.893862064369678,
+        "share_change_5d_pct": 0.765,
+        "share_change_20d_pct": -5.729,
+        "quadrant": "价格下跌 / 近5日份额增加"
+      },
+      {
+        "code": "159819",
+        "name": "人工智能ETF 易方达",
+        "index": "人工智能",
+        "price_close": 1.296,
+        "price_change_5d_pct": -6.763,
+        "price_change_20d_pct": 5.452,
+        "annual_share_change_pct": -19.25956359812499,
+        "share_change_5d_pct": 0.509,
+        "share_change_20d_pct": -1.644,
+        "quadrant": "价格下跌 / 近5日份额增加"
+      },
+      {
+        "code": "159852",
+        "name": "软件ETF 嘉实",
+        "index": "软件",
+        "price_close": 0.611,
+        "price_change_5d_pct": -0.489,
+        "price_change_20d_pct": 10.289,
+        "annual_share_change_pct": 103.87185983567552,
+        "share_change_5d_pct": 3.851,
+        "share_change_20d_pct": 1.705,
+        "quadrant": "价格下跌 / 近5日份额增加"
       }
     ]
   }
