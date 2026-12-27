@@ -7939,7 +7939,7 @@
   },
   {
     "date": "2026-12-27",
-    "updated_at": "2026-12-26T21:50:49.160889+00:00",
+    "updated_at": "2026-12-27T13:19:46.656836+00:00",
     "funds": [
       {
         "code": "588000",
@@ -7966,18 +7966,6 @@
         "quadrant": "价格下跌 / 近5日份额减少"
       },
       {
-        "code": "588170",
-        "name": "科创半导体ETF 华夏",
-        "index": "科创半导体",
-        "price_close": 0.702,
-        "price_change_5d_pct": -12.469,
-        "price_change_20d_pct": -5.007,
-        "annual_share_change_pct": 3712.6193230379145,
-        "share_change_5d_pct": 0.241,
-        "share_change_20d_pct": 31.35,
-        "quadrant": "价格下跌 / 近5日份额增加"
-      },
-      {
         "code": "588760",
         "name": "科创人工智能ETF 广发",
         "index": "科创人工智能",
@@ -7988,30 +7976,6 @@
         "share_change_5d_pct": 2.865,
         "share_change_20d_pct": -0.744,
         "quadrant": "价格下跌 / 近5日份额增加"
-      },
-      {
-        "code": "588050",
-        "name": "科创50ETF 工银",
-        "index": "科创50",
-        "price_close": 1.265,
-        "price_change_5d_pct": -7.799,
-        "price_change_20d_pct": -10.347,
-        "annual_share_change_pct": -18.97230400183088,
-        "share_change_5d_pct": -1.64,
-        "share_change_20d_pct": -5.008,
-        "quadrant": "价格下跌 / 近5日份额减少"
-      },
-      {
-        "code": "159819",
-        "name": "人工智能ETF 易方达",
-        "index": "人工智能",
-        "price_close": 1.273,
-        "price_change_5d_pct": -7.754,
-        "price_change_20d_pct": -5.774,
-        "annual_share_change_pct": -20.442698767156227,
-        "share_change_5d_pct": -2.882,
-        "share_change_20d_pct": -4.005,
-        "quadrant": "价格下跌 / 近5日份额减少"
       }
     ]
   }
