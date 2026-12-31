@@ -670,5 +670,13 @@
     "direct_count": 0,
     "tech_count": 139,
     "signal": "新闻线索偏向进场（待验证）"
+  },
+  {
+    "date": "2027-01-01",
+    "updated_at": "2026-12-31T19:49:57.944365+00:00",
+    "count": 263,
+    "direct_count": 0,
+    "tech_count": 136,
+    "signal": "新闻线索偏向进场（待验证）"
   }
 ]
